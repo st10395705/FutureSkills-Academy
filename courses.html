@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Courses — FutureSkills Academy</title>
+  <meta name="description" content="Browse academic support, digital skills and entrepreneurship courses." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">FS</span>
+        <span>Future<span class="text-gradient">Skills</span></span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="courses.html" class="active">Courses</a>
+        <a href="certificates.html">Certificates</a>
+        <a href="career.html">Career Hub</a>
+        <a href="mentorship.html">Mentorship</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="nav-cta">
+        <a href="dashboard.html" class="btn btn-ghost btn-sm">Sign in</a>
+        <a href="courses.html" class="btn btn-primary btn-sm">Enroll Now</a>
+      </div>
+      <button class="nav-toggle" aria-label="Menu"><span></span></button>
+    </div>
+  </header>
+
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Browse the catalogue</span>
+        <h2>Courses that <span class="text-gradient">prepare you for the real world</span></h2>
+        <p class="lead">Pick a track, learn at your pace, build a portfolio, and earn a verified certificate.</p>
+      </div>
+
+      <!-- Filter chips -->
+      <div class="filter-bar">
+        <button class="chip active" data-filter="all">All</button>
+        <button class="chip" data-filter="academic">Academic Support</button>
+        <button class="chip" data-filter="digital">Digital Skills</button>
+        <button class="chip" data-filter="entrepreneurship">Entrepreneurship</button>
+      </div>
+
+      <!-- Academic Support -->
+      <div class="category-block" data-category="academic" id="academic">
+        <h2>📚 Academic Support</h2>
+        <p class="sub">Pass matric and university subjects with confidence.</p>
+        <div class="grid grid-4">
+          <div class="card course-card"><div class="meta"><span class="badge">Grade 10–12</span></div><h3>Mathematics</h3><p>Algebra, geometry, calculus and exam-style problem solving.</p><a class="btn btn-ghost btn-sm" href="dashboard.html">Enroll</a></div>
+          <div class="card course-card"><div class="meta"><span class="badge">Grade 10–12</span></div><h3>Accounting</h3><p>Master journals, ledgers, and financial statements step by step.</p><a class="btn btn-ghost btn-sm" href="dashboard.html">Enroll</a></div>
+          <div class="card course-card"><div class="meta"><span class="badge">Grade 10–12</span></div><h3>Business Studies</h3><p>Macro/micro environments, contracts, ethics and business functions.</p><a class="btn btn-ghost btn-sm" href="dashboard.html">Enroll</a></div>
+          <div class="card course-card"><div class="meta"><span class="badge">University</span></div><h3>Information Systems</h3><p>Databases, systems analysis, and IT in modern organisations.</p><a class="btn btn-ghost btn-sm" href="dashboard.html">Enroll</a></div>
+        </div>
+      </div>
+
+      <!-- Digital Skills -->
+      <div class="category-block" data-category="digital" id="digital">
+        <h2>💻 Digital Skills</h2>
+        <p class="sub">Work-ready tools every modern professional needs.</p>
+        <div class="grid grid-4">
+          <div class="card course-card"><div class="meta"><span class="badge badge-cyan">Beginner</span></div><h3>Basic Computer Skills</h3><p>Files, internet, email and office basics — confidence on any computer.</p><a class="btn btn-ghost btn-sm" href="dashboard.html">Enroll</a></div>
+          <div class="card course-card"><div class="meta"><span class="badge badge-cyan">Intermediate</span></div><h3>Excel & Data Analysis</h3><p>Formulas, pivot tables, charts, and dashboards that impress.</p><a class="btn btn-ghost btn-sm" href="dashboard.html">Enroll</a></div>
+          <div class="card course-card"><div class="meta"><span class="badge badge-cyan">Beginner</span></div><h3>Coding for Beginners</h3><p>HTML, CSS and JavaScript — build your first website in 4 weeks.</p><a class="btn btn-ghost btn-sm" href="dashboard.html">Enroll</a></div>
+          <div class="card course-card"><div class="meta"><span class="badge badge-cyan">Intermediate</span></div><h3>Digital Marketing</h3><p>SEO, social media, content, and analytics for growing brands.</p><a class="btn btn-ghost btn-sm" href="dashboard.html">Enroll</a></div>
+        </div>
+      </div>
+
+      <!-- Entrepreneurship -->
+      <div class="category-block" data-category="entrepreneurship" id="entrepreneurship">
+        <h2>🚀 Entrepreneurship</h2>
+        <p class="sub">Build your own business with practical, proven frameworks.</p>
+        <div class="grid grid-3">
+          <div class="card course-card"><div class="meta"><span class="badge badge-amber">Starter</span></div><h3>How to Start a Business</h3><p>From idea to validation, registration, and your first customer.</p><a class="btn btn-ghost btn-sm" href="dashboard.html">Enroll</a></div>
+          <div class="card course-card"><div class="meta"><span class="badge badge-amber">Starter</span></div><h3>Writing a Business Plan</h3><p>A clear, lender-friendly business plan you can actually use.</p><a class="btn btn-ghost btn-sm" href="dashboard.html">Enroll</a></div>
+          <div class="card course-card"><div class="meta"><span class="badge badge-amber">Advanced</span></div><h3>Funding & Investment Basics</h3><p>Grants, loans, pitches, and investor conversations explained simply.</p><a class="btn btn-ghost btn-sm" href="dashboard.html">Enroll</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="brand"><span class="brand-mark">FS</span><span>Future<span class="text-gradient">Skills</span></span></a>
+        <p style="margin-top:12px;max-width:320px;font-size:.9rem;">Empowering South African youth with future-ready skills, certificates and real career opportunities.</p>
+      </div>
+      <div><h4>Learn</h4><ul>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="certificates.html">Certificates</a></li>
+        <li><a href="career.html">Career Hub</a></li>
+        <li><a href="mentorship.html">Mentorship</a></li>
+      </ul></div>
+      <div><h4>Company</h4><ul>
+        <li><a href="index.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="contact.html">FAQs</a></li>
+      </ul></div>
+      <div><h4>Connect</h4><ul>
+        <li><a href="contact.html">hello@futureskills.co.za</a></li>
+        <li><a href="contact.html">Johannesburg, ZA</a></li>
+      </ul></div>
+    </div>
+    <div class="container footer-bot">
+      <p>© 2026 FutureSkills Academy · Johannesburg, South Africa</p>
+      <p>Built with hope, opportunity, and growth.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

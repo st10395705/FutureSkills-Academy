@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Certificates — FutureSkills Academy</title>
+  <meta name="description" content="Earn verified digital certificates and verify any FutureSkills credential." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">FS</span>
+        <span>Future<span class="text-gradient">Skills</span></span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="courses.html">Courses</a>
+        <a href="certificates.html" class="active">Certificates</a>
+        <a href="career.html">Career Hub</a>
+        <a href="mentorship.html">Mentorship</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="nav-cta">
+        <a href="dashboard.html" class="btn btn-ghost btn-sm">Sign in</a>
+        <a href="courses.html" class="btn btn-primary btn-sm">Enroll Now</a>
+      </div>
+      <button class="nav-toggle" aria-label="Menu"><span></span></button>
+    </div>
+  </header>
+
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Certificates</span>
+        <h2>Earn certificates that <span class="text-gradient">actually open doors</span></h2>
+        <p class="lead">Every course ends with a verified digital certificate you can share on LinkedIn or your CV.</p>
+      </div>
+
+      <div class="steps">
+        <div class="step"><h3>Learn</h3><p>Complete the course lessons at your own pace — phone or laptop.</p></div>
+        <div class="step"><h3>Complete</h3><p>Pass the final assessment with at least 70% and submit your project.</p></div>
+        <div class="step"><h3>Verify</h3><p>Receive a signed digital certificate with a unique code anyone can verify.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head"><h2>Sample digital certificate</h2><p>Try code <strong>FSA-2026-001</strong> below.</p></div>
+
+      <div class="certificate">
+        <div class="cert-head">
+          <div class="brand"><span class="brand-mark">FS</span><span>FutureSkills Academy</span></div>
+          <div class="seal">VERIFIED<br/>2026</div>
+        </div>
+        <div class="cert-body">
+          <small>Certificate of Completion</small>
+          <div class="name">Nkosi Mbatha</div>
+          <p style="color:var(--muted);font-size:.85rem;">has successfully completed</p>
+          <p class="course">Coding for Beginners · 40 hours</p>
+        </div>
+        <div class="cert-foot">
+          <div class="sig">Director, FutureSkills Academy</div>
+          <div style="text-align:center;">
+            <div class="qr"></div>
+            <small style="color:var(--muted);font-size:.7rem;display:block;margin-top:4px;">FSA-2026-001</small>
+          </div>
+        </div>
+      </div>
+
+      <form id="verify-form" class="verify-box">
+        <input type="text" placeholder="Enter certificate code (e.g. FSA-2026-001)" required />
+        <button type="submit" class="btn btn-primary">Verify</button>
+      </form>
+      <div id="verify-result"></div>
+    </div>
+  </section>
+
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="brand"><span class="brand-mark">FS</span><span>Future<span class="text-gradient">Skills</span></span></a>
+        <p style="margin-top:12px;max-width:320px;font-size:.9rem;">Empowering South African youth with future-ready skills, certificates and real career opportunities.</p>
+      </div>
+      <div><h4>Learn</h4><ul>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="certificates.html">Certificates</a></li>
+        <li><a href="career.html">Career Hub</a></li>
+        <li><a href="mentorship.html">Mentorship</a></li>
+      </ul></div>
+      <div><h4>Company</h4><ul>
+        <li><a href="index.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="contact.html">FAQs</a></li>
+      </ul></div>
+      <div><h4>Connect</h4><ul>
+        <li><a href="contact.html">hello@futureskills.co.za</a></li>
+        <li><a href="contact.html">Johannesburg, ZA</a></li>
+      </ul></div>
+    </div>
+    <div class="container footer-bot">
+      <p>© 2026 FutureSkills Academy · Johannesburg, South Africa</p>
+      <p>Built with hope, opportunity, and growth.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

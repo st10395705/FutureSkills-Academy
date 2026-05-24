@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dashboard — FutureSkills Academy</title>
+  <meta name="description" content="Your learning dashboard." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="dash-body">
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/images/logo.jpg" alt="FutureSkills Academy" class="brand-logo" />
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="courses.html">Courses</a>
+        <a href="certificates.html">Certificates</a>
+        <a href="career.html">Career Hub</a>
+        <a href="mentorship.html">Mentorship</a>
+        <a href="dashboard.html" class="active">Dashboard</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="nav-cta">
+        <a href="dashboard.html" class="btn btn-ghost btn-sm">Sign in</a>
+        <a href="courses.html" class="btn btn-primary btn-sm">Enroll Now</a>
+      </div>
+      <button class="nav-toggle" aria-label="Menu"><span></span></button>
+    </div>
+  </header>
+
+
+  <div class="dash-layout">
+    <aside class="sidebar">
+      <button class="sidebar-close" aria-label="Close menu">✕</button>
+      <a href="index.html" class="brand"><img src="assets/images/logo.jpg" alt="FutureSkills Academy" class="brand-logo" /></a>
+      <a href="dashboard.html" class="active">🏠 Overview</a>
+      <a href="courses.html">📚 My courses</a>
+      <a href="certificates.html">🏆 Certificates</a>
+      <a href="mentorship.html">🎓 Mentorship</a>
+      <a href="career.html">💼 Career Hub</a>
+      <a href="contact.html">⚙️ Settings</a>
+      <div class="spacer"></div>
+      <a href="index.html" class="sign-out">↩  Sign out</a>
+    </aside>
+
+    <main class="dash-main">
+      <div class="dash-top">
+        <div style="display:flex;gap:12px;align-items:center;">
+          <button class="btn btn-ghost btn-sm dash-topbar-toggle" aria-label="Open menu">☰</button>
+          <div>
+            <h1>Welcome back, Dintle 👋</h1>
+            <p>You're on a 5-day learning streak. Keep going!</p>
+          </div>
+        </div>
+        <div class="right">
+          <span class="badge badge-green">● Online</span>
+          <div class="avatar">DL</div>
+        </div>
+      </div>
+
+      <div class="dash-grid">
+        <!-- Welcome banner -->
+        <div class="dc dc-welcome">
+          <div>
+            <h2>Ready for today's lesson?</h2>
+            <p>You have 2 lessons and 1 quiz scheduled for today.</p>
+          </div>
+          <a href="courses.html" class="btn btn-ghost" style="background:#fff;color:var(--primary);border-color:transparent;">Continue learning →</a>
+        </div>
+
+        <!-- My courses -->
+        <div class="dc dc-courses">
+          <h3>My courses</h3>
+          <div class="course-row"><div class="info"><strong>Coding for Beginners</strong><small>Module 6 of 10</small></div><div class="bar" style="width:140px;"><i data-progress="72"></i></div><span class="badge">72%</span></div>
+          <div class="course-row"><div class="info"><strong>Excel & Data Analysis</strong><small>Module 3 of 8</small></div><div class="bar" style="width:140px;"><i data-progress="40"></i></div><span class="badge badge-cyan">40%</span></div>
+          <div class="course-row"><div class="info"><strong>Writing a Business Plan</strong><small>Module 1 of 6</small></div><div class="bar" style="width:140px;"><i data-progress="18"></i></div><span class="badge badge-amber">18%</span></div>
+          <div class="course-row"><div class="info"><strong>Mathematics — Grade 12</strong><small>Module 9 of 12</small></div><div class="bar" style="width:140px;"><i data-progress="88"></i></div><span class="badge badge-green">88%</span></div>
+        </div>
+
+        <!-- Side stack -->
+        <div class="dc-side">
+          <div class="dc">
+            <h3>Continue learning</h3>
+            <p style="color:var(--navy);font-weight:600;margin-bottom:4px;">JavaScript Functions</p>
+            <p style="font-size:.85rem;">Lesson 3 of 6 · 12 min remaining</p>
+            <div class="bar" style="margin-top:10px;"><i data-progress="55"></i></div>
+            <a href="#" class="btn btn-primary btn-sm btn-block" style="margin-top:14px;">▶ Resume</a>
+          </div>
+          <div class="dc">
+            <h3>Certificate progress</h3>
+            <p style="font-size:.85rem;">Coding for Beginners</p>
+            <div class="bar" style="margin:8px 0;"><i data-progress="72"></i></div>
+            <p style="font-size:.8rem;color:var(--muted);">3 modules and a final project away from your certificate.</p>
+          </div>
+        </div>
+
+        <!-- Quiz demo -->
+        <div class="dc dc-quiz" id="quiz" data-answer="2">
+          <h3>Quick quiz · JavaScript</h3>
+          <p class="quiz-q">Which keyword declares a constant value?</p>
+          <div class="quiz-opts">
+            <button type="button">var</button>
+            <button type="button">let</button>
+            <button type="button">const</button>
+            <button type="button">final</button>
+          </div>
+          <p class="quiz-score">Answer to score points →</p>
+        </div>
+
+        <!-- Quiz scores list -->
+        <div class="dc dc-cert">
+          <h3>Recent quiz scores</h3>
+          <div class="course-row"><div class="info"><strong>HTML Basics</strong><small>2 days ago</small></div><span class="badge badge-green">95%</span></div>
+          <div class="course-row"><div class="info"><strong>CSS Layout</strong><small>4 days ago</small></div><span class="badge badge-green">88%</span></div>
+          <div class="course-row"><div class="info"><strong>Excel Formulas</strong><small>1 week ago</small></div><span class="badge">76%</span></div>
+        </div>
+
+        <!-- Mentorship preview -->
+        <div class="dc dc-mentor">
+          <h3>Upcoming mentorship</h3>
+          <div style="display:flex;gap:12px;align-items:center;">
+            <div class="avatar" style="width:48px;height:48px;font-size:1rem;">KN</div>
+            <div>
+              <strong style="color:var(--navy);">Kabelo Ndlela</strong>
+              <p style="font-size:.82rem;margin:0;">Tomorrow · 14:00 SAST</p>
+            </div>
+          </div>
+          <a href="mentorship.html" class="btn btn-ghost btn-sm btn-block" style="margin-top:14px;">View all sessions</a>
+        </div>
+
+        <!-- Activity -->
+        <div class="dc dc-activity">
+          <h3>Recent activity</h3>
+          <div class="activity"><span class="dot"></span><span>Completed lesson <strong>JavaScript Loops</strong></span><span class="when">2 hours ago</span></div>
+          <div class="activity"><span class="dot" style="background:var(--accent)"></span><span>Earned badge <strong>Excel Explorer</strong></span><span class="when">Yesterday</span></div>
+          <div class="activity"><span class="dot" style="background:var(--success)"></span><span>Scored 95% on <strong>HTML Basics Quiz</strong></span><span class="when">2 days ago</span></div>
+          <div class="activity"><span class="dot" style="background:var(--warning)"></span><span>Booked mentor session with <strong>Naledi Dlamini</strong></span><span class="when">3 days ago</span></div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="brand"><img src="assets/images/logo.jpg" alt="FutureSkills Academy" class="brand-logo" /></a>
+        <p style="margin-top:12px;max-width:320px;font-size:.9rem;">Empowering South African youth with future-ready skills, certificates and real career opportunities.</p>
+      </div>
+      <div><h4>Learn</h4><ul>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="certificates.html">Certificates</a></li>
+        <li><a href="career.html">Career Hub</a></li>
+        <li><a href="mentorship.html">Mentorship</a></li>
+      </ul></div>
+      <div><h4>Company</h4><ul>
+        <li><a href="index.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="contact.html">FAQs</a></li>
+      </ul></div>
+      <div><h4>Connect</h4><ul>
+        <li><a href="contact.html">hello@futureskills.co.za</a></li>
+        <li><a href="contact.html">Johannesburg, ZA</a></li>
+      </ul></div>
+    </div>
+    <div class="container footer-bot">
+      <p>© 2026 FutureSkills Academy · Johannesburg, South Africa</p>
+      <p>Built with hope, opportunity, and growth.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
